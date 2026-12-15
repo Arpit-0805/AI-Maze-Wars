@@ -1,6 +1,6 @@
 # AI MAZE WARS – THE INTELLIGENT ARENA
 
-A 2D top-down sci-fi strategy and pathfinding game built in Python and Pygame for a college **Artificial Intelligence and Its Applications** hackathon / CA2 demonstration. A human player competes in real time against an autonomous AI opponent inside a procedurally generated laboratory maze.
+A 2D top-down sci-fi strategy and pathfinding game built in Python and Pygame for a college **Artificial Intelligence and Its Applications** hackathon demonstration. A human player competes in real time against an autonomous AI opponent inside a procedurally generated laboratory maze.
 
 ## Key Features
 - **Procedural Solvable Mazes:** Generated via Recursive Backtracking with controlled tactical loops and validated with BFS so every energy core and the exit portal are reachable.
